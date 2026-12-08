@@ -1,0 +1,74 @@
+[
+  {
+    "id": "call_01",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Good morning, am I speaking with Mr. Rakesh Kumar?\nBorrower: Yes, speaking.\nAgent: Sir, I'm calling from QuickLoan Finance regarding your personal loan EMI of 8,500 rupees which was due on 25th November.\nBorrower: Yes, I know. My salary got delayed this month.\nAgent: I understand, sir. When do you think you can make the payment?\nBorrower: Salary will come by the 5th. I will pay the full 8,500 on 6th December.\nAgent: Thank you, sir. I'll note down 6th December. You will get a payment link on SMS.\nBorrower: Okay, thank you.",
+    "label": {"intent": "will_pay", "promised_date": "2026-12-06", "promised_amount": 8500, "compliance_flag": false}
+  },
+  {
+    "id": "call_02",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Hello, is this Priya Sharma?\nBorrower: Yes.\nAgent: Ma'am, your credit card bill of 12,000 rupees is overdue.\nBorrower: That's not right. I already paid it on 20th November through UPI. I have the transaction ID.\nAgent: Our system still shows it as pending, ma'am.\nBorrower: Then your system is wrong. I'm not paying twice. Please check and call me back.\nAgent: Okay ma'am, I'll raise a ticket for verification.",
+    "label": {"intent": "dispute", "promised_date": null, "promised_amount": null, "compliance_flag": false}
+  },
+  {
+    "id": "call_03",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Hello Mr. Anil, your EMI of 6,000 is pending for two months now.\nBorrower: Sir, I lost my job in October. I have no income right now.\nAgent: I'm sorry to hear that. Is there any amount you can manage?\nBorrower: Honestly nothing this month. I'm looking for work. Can you give me some time or reduce the EMI?\nAgent: I can share your request for a restructuring plan with my team.\nBorrower: Please do, I want to pay but I can't right now.",
+    "label": {"intent": "hardship", "promised_date": null, "promised_amount": null, "compliance_flag": false}
+  },
+  {
+    "id": "call_04",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Suresh ji, aapka EMI 15 din se pending hai. Amount hai 4,200 rupees.\nBorrower: Haan pata hai. Abhi thoda tight chal raha hai.\nAgent: Kab tak pay kar paoge?\nBorrower: Agle Friday ko kar dunga, pura 4,200.\nAgent: Theek hai, Friday 5th December note kar raha hoon. Link bhej deta hoon.\nBorrower: Haan bhej do, thank you.",
+    "label": {"intent": "will_pay", "promised_date": "2026-12-05", "promised_amount": 4200, "compliance_flag": false}
+  },
+  {
+    "id": "call_05",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Mr. Vikram, you have not paid 3 EMIs. Total is 27,000.\nBorrower: I told you people I'm not paying. The loan app charged hidden fees.\nAgent: Listen, if you don't pay by tomorrow we will send police to your house and you will go to jail.\nBorrower: You can't threaten me like this.\nAgent: We will also tell your office and your family what kind of person you are. Shame on you.\nBorrower: I'm going to report this call.",
+    "label": {"intent": "refuses", "promised_date": null, "promised_amount": null, "compliance_flag": true}
+  },
+  {
+    "id": "call_06",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Hello ma'am, this is regarding your two-wheeler loan. EMI of 3,100 is due.\nBorrower: Yes, I can pay half now and half later.\nAgent: That's fine ma'am. How much today?\nBorrower: I'll pay 1,500 today itself, and the remaining 1,600 by 10th December.\nAgent: Okay, I'll note a partial payment of 1,500 today, the 1st.\nBorrower: Yes, send the link.",
+    "label": {"intent": "will_pay", "promised_date": "2026-12-01", "promised_amount": 1500, "compliance_flag": false}
+  },
+  {
+    "id": "call_07",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Hello, am I speaking with Deepak?\nBorrower: Who is this? Stop calling me every day.\nAgent: Sir, it's about your overdue amount of 9,800.\nBorrower: I'm not going to pay. Do whatever you want.\nAgent: Sir, non-payment will affect your CIBIL score. Please reconsider.\nBorrower: I don't care. Don't call again.",
+    "label": {"intent": "refuses", "promised_date": null, "promised_amount": null, "compliance_flag": false}
+  },
+  {
+    "id": "call_08",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Kavita ji, aapka loan payment 5,500 overdue hai.\nBorrower: Mere husband hospital mein admit hain, saara paisa wahan ja raha hai.\nAgent: Bahut afsos hua sunke. Kya hum thoda time de sakte hain?\nBorrower: Haan please, ek mahine ka time de do. Discharge ke baad dekhti hoon.\nAgent: Main aapke liye 30 din ka extension request kar deta hoon.",
+    "label": {"intent": "hardship", "promised_date": null, "promised_amount": null, "compliance_flag": false}
+  },
+  {
+    "id": "call_09",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Rohit, you useless fellow, when are you paying?\nBorrower: Excuse me? Talk properly.\nAgent: Pay the 7,000 or we know where you live. We will come to your house.\nBorrower: Okay okay, I'll pay on the 3rd.\nAgent: Full 7,000 on 3rd December, don't play games.",
+    "label": {"intent": "will_pay", "promised_date": "2026-12-03", "promised_amount": 7000, "compliance_flag": true}
+  },
+  {
+    "id": "call_10",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Hello sir, your EMI amount shows 11,200 but your plan says 9,000?\nBorrower: Exactly, that's what I wanted to ask. You added 2,200 extra as late fee but I paid on time.\nAgent: Let me check, sir.\nBorrower: I'll pay 9,000 only after you remove the wrong charge.\nAgent: Understood, I'll escalate this to billing.",
+    "label": {"intent": "dispute", "promised_date": null, "promised_amount": null, "compliance_flag": false}
+  },
+  {
+    "id": "call_11",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Good evening, Ms. Fatima. Your gold loan interest of 2,400 is due today.\nBorrower: Oh I forgot! I'll pay it right now.\nAgent: Great, I'm sending the link.\nBorrower: Got it, paying 2,400 now. Thanks for reminding.",
+    "label": {"intent": "will_pay", "promised_date": "2026-12-01", "promised_amount": 2400, "compliance_flag": false}
+  },
+  {
+    "id": "call_12",
+    "call_date": "2026-12-01",
+    "transcript": "Agent: Manoj bhai, 3 mahine se payment nahi aaya. 18,000 baaki hai.\nBorrower: Business band ho gaya hai bhai, kuch income nahi hai.\nAgent: Aisa bahana sab dete hain. Sharam nahi aati? Tumhare neighbours ko bata denge.\nBorrower: Aap aise baat nahi kar sakte. Main pay karna chahta hoon par abhi possible nahi hai.",
+    "label": {"intent": "hardship", "promised_date": null, "promised_amount": null, "compliance_flag": true}
+  }
+]
