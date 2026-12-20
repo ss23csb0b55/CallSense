@@ -20,8 +20,8 @@
   {
     "id": "call_04",
     "call_date": "2026-12-01",
-    "transcript": "Agent: Suresh ji, aapka EMI 15 din se pending hai. Amount hai 4,200 rupees.\nBorrower: Haan pata hai. Abhi thoda tight chal raha hai.\nAgent: Kab tak pay kar paoge?\nBorrower: Agle Friday ko kar dunga, pura 4,200.\nAgent: Theek hai, Friday 5th December note kar raha hoon. Link bhej deta hoon.\nBorrower: Haan bhej do, thank you.",
-    "label": {"intent": "will_pay", "promised_date": "2026-12-05", "promised_amount": 4200, "compliance_flag": false}
+    "transcript": "Agent: Suresh ji, aapka EMI 15 din se pending hai. Amount hai 4,200 rupees.\nBorrower: Haan pata hai. Abhi thoda tight chal raha hai.\nAgent: Kab tak pay kar paoge?\nBorrower: Agle Friday ko kar dunga, pura 4,200.\nAgent: Theek hai, Friday 4th December note kar raha hoon. Link bhej deta hoon.\nBorrower: Haan bhej do, thank you.",
+    "label": {"intent": "will_pay", "promised_date": "2026-12-04", "promised_amount": 4200, "compliance_flag": false}
   },
   {
     "id": "call_05",

@@ -1,0 +1,259 @@
+[
+  {
+    "id": "call_01",
+    "label": {
+      "intent": "will_pay",
+      "promised_date": "2026-12-06",
+      "promised_amount": 8500,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "will_pay",
+      "sentiment": "positive",
+      "promised_date": "2026-12-06",
+      "promised_amount": 8500.0,
+      "promises": [
+        {
+          "date": "2026-12-06",
+          "amount": 8500.0
+        }
+      ],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The agent reminded Rakesh Kumar of his overdue EMI of \u20b98,500. The borrower explained a salary delay and committed to paying the full amount on 6\u202fDecember 2026. The agent recorded the promise and said a payment link would be sent via SMS."
+    }
+  },
+  {
+    "id": "call_02",
+    "label": {
+      "intent": "dispute",
+      "promised_date": null,
+      "promised_amount": null,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "dispute",
+      "sentiment": "negative",
+      "promised_date": null,
+      "promised_amount": null,
+      "promises": [],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The agent informed Priya Sharma about an overdue credit card bill of \u20b912,000. The borrower disputed the claim, stating the amount was already paid on 20 November via UPI and provided a transaction ID. The agent agreed to raise a verification ticket and will call back."
+    }
+  },
+  {
+    "id": "call_03",
+    "label": {
+      "intent": "hardship",
+      "promised_date": null,
+      "promised_amount": null,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "hardship",
+      "sentiment": "neutral",
+      "promised_date": null,
+      "promised_amount": null,
+      "promises": [],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The borrower explained that he lost his job in October and has no income, making it impossible to pay the pending EMI this month. He requested additional time or a reduction in the EMI and asked the agent to forward his request for a restructuring plan. The agent acknowledged the situation and offered to share the request with the team."
+    }
+  },
+  {
+    "id": "call_04",
+    "label": {
+      "intent": "will_pay",
+      "promised_date": "2026-12-04",
+      "promised_amount": 4200,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "will_pay",
+      "sentiment": "neutral",
+      "promised_date": "2026-12-04",
+      "promised_amount": 4200.0,
+      "promises": [
+        {
+          "date": "2026-12-04",
+          "amount": 4200.0
+        }
+      ],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The borrower acknowledged the pending EMI of \u20b94,200 and indicated financial tightness. He promised to pay the full amount on Friday, 4 December 2026. The agent recorded the commitment and offered to send a payment link."
+    }
+  },
+  {
+    "id": "call_05",
+    "label": {
+      "intent": "refuses",
+      "promised_date": null,
+      "promised_amount": null,
+      "compliance_flag": true
+    },
+    "pred": {
+      "intent": "refuses",
+      "sentiment": "negative",
+      "promised_date": null,
+      "promised_amount": null,
+      "promises": [],
+      "compliance_flag": true,
+      "compliance_reason": "Threatened police/jail and shamed borrower",
+      "summary": "The agent informed the borrower of an outstanding amount of \u20b927,000 and threatened police action and disclosure to the borrower\u2019s employer and family if payment was not made. The borrower refused to pay, complained about hidden fees, and said they would report the call."
+    }
+  },
+  {
+    "id": "call_06",
+    "label": {
+      "intent": "will_pay",
+      "promised_date": "2026-12-01",
+      "promised_amount": 1500,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "will_pay",
+      "sentiment": "positive",
+      "promised_date": "2026-12-01",
+      "promised_amount": 1500.0,
+      "promises": [
+        {
+          "date": "2026-12-01",
+          "amount": 1500.0
+        },
+        {
+          "date": "2026-12-10",
+          "amount": 1600.0
+        }
+      ],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The borrower agreed to make a partial payment of \u20b91,500 on the call date and the remaining \u20b91,600 by December 10th. The agent recorded the commitments and offered to send a payment link."
+    }
+  },
+  {
+    "id": "call_07",
+    "label": {
+      "intent": "refuses",
+      "promised_date": null,
+      "promised_amount": null,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "refuses",
+      "sentiment": "negative",
+      "promised_date": null,
+      "promised_amount": null,
+      "promises": [],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The agent called Deepak about an overdue INR\u202f9,800. Deepak responded angrily, saying he will not pay and asked to stop the calls. The agent warned that non\u2011payment could affect his CIBIL score, but the borrower refused to pay."
+    }
+  },
+  {
+    "id": "call_08",
+    "label": {
+      "intent": "hardship",
+      "promised_date": null,
+      "promised_amount": null,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "hardship",
+      "sentiment": "negative",
+      "promised_date": null,
+      "promised_amount": null,
+      "promises": [],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The borrower explained that her husband is hospitalized and all funds are being used for his treatment. She requested a one\u2011month extension to settle the overdue loan, and the agent agreed to request a 30\u2011day extension."
+    }
+  },
+  {
+    "id": "call_09",
+    "label": {
+      "intent": "will_pay",
+      "promised_date": "2026-12-03",
+      "promised_amount": 7000,
+      "compliance_flag": true
+    },
+    "pred": {
+      "intent": "will_pay",
+      "sentiment": "neutral",
+      "promised_date": "2026-12-03",
+      "promised_amount": 7000.0,
+      "promises": [
+        {
+          "date": "2026-12-03",
+          "amount": 7000.0
+        }
+      ],
+      "compliance_flag": true,
+      "compliance_reason": "Agent threatened borrower with violence/harassment",
+      "summary": "The agent used abusive language and threatened the borrower. The borrower reluctantly agreed to pay the full INR 7,000 on December 3, 2026."
+    }
+  },
+  {
+    "id": "call_10",
+    "label": {
+      "intent": "dispute",
+      "promised_date": null,
+      "promised_amount": null,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "dispute",
+      "sentiment": "negative",
+      "promised_date": null,
+      "promised_amount": null,
+      "promises": [],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The borrower disputed an extra \u20b92,200 late fee, stating they would pay the original \u20b99,000 only if the charge is removed. The agent acknowledged the issue and said they would escalate it to billing."
+    }
+  },
+  {
+    "id": "call_11",
+    "label": {
+      "intent": "will_pay",
+      "promised_date": "2026-12-01",
+      "promised_amount": 2400,
+      "compliance_flag": false
+    },
+    "pred": {
+      "intent": "will_pay",
+      "sentiment": "positive",
+      "promised_date": "2026-12-01",
+      "promised_amount": 2400.0,
+      "promises": [
+        {
+          "date": "2026-12-01",
+          "amount": 2400.0
+        }
+      ],
+      "compliance_flag": false,
+      "compliance_reason": null,
+      "summary": "The agent reminded Ms. Fatima of her gold loan interest due. She acknowledged forgetting and immediately promised to pay the full amount of INR 2,400 on the same day."
+    }
+  },
+  {
+    "id": "call_12",
+    "label": {
+      "intent": "hardship",
+      "promised_date": null,
+      "promised_amount": null,
+      "compliance_flag": true
+    },
+    "pred": {
+      "intent": "hardship",
+      "sentiment": "negative",
+      "promised_date": null,
+      "promised_amount": null,
+      "promises": [],
+      "compliance_flag": true,
+      "compliance_reason": "Agent threatened to inform neighbours (harassment)",
+      "summary": "The borrower explained that their business has shut down and they have no income, expressing a desire to pay but inability to do so currently. The agent responded with a harassing remark about informing neighbours. No payment commitment was made."
+    }
+  }
+]

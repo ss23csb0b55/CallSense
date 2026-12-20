@@ -8,7 +8,7 @@ from typing import Optional
 from groq import Groq
 
 from app import config
-from app.schemas import CallAnalysis
+from app.schemas import CallAnalysis, Intent
 
 # Phrases that should never come from a collections agent (RBI fair-practice code).
 # This rule-based check runs alongside the LLM as a cheap, explainable safety net.
@@ -36,9 +36,15 @@ ONLY a JSON object with these keys:
     hardship  = borrower wants to pay but cannot due to job loss, illness, etc.
     refuses   = borrower clearly refuses to pay
 - sentiment: one of "positive", "neutral", "negative" (borrower's tone)
-- promised_date: the date the borrower promised to pay, as YYYY-MM-DD, else null.
-    Resolve relative dates ("next Friday", "15th") using the call date given.
-- promised_amount: amount in INR the borrower promised, as a number, else null
+- promised_date: date of the borrower's EARLIEST promised payment, as YYYY-MM-DD, else null.
+    If the borrower promises to pay "today", use the call date.
+    If the agent confirms a specific date, use that confirmed date.
+    Otherwise resolve relative dates ("next Friday", "15th") from the call date and weekday given.
+    Only count unconditional commitments. An offer that depends on a condition
+    ("I'll pay only after you remove the charge") is NOT a promise: use null.
+- promised_amount: amount in INR of that EARLIEST payment, as a number, else null
+    (e.g. "1,500 today and 1,600 by 10th" -> 1500, the payment due first)
+- promises: list of ALL promised payments as [{"date": "YYYY-MM-DD", "amount": number}], earliest first; [] if none
 - compliance_flag: true ONLY if the AGENT threatens, abuses, shames or harasses
     the borrower (e.g. threatens police/jail, insults, contacts family/employer)
 - compliance_reason: short reason if compliance_flag is true, else null
@@ -88,7 +94,8 @@ def analyze(transcript: str, client: Groq, call_date: Optional[date] = None) -> 
             {"role": "system", "content": SYSTEM_PROMPT},
             {
                 "role": "user",
-                "content": f"Call date: {call_date.isoformat()}\n\nTranscript:\n{transcript}",
+                # Weekday is included because LLMs are unreliable at working it out themselves.
+                "content": f"Call date: {call_date.isoformat()} ({call_date.strftime('%A')})\n\nTranscript:\n{transcript}",
             },
         ],
     )
@@ -96,11 +103,28 @@ def analyze(transcript: str, client: Groq, call_date: Optional[date] = None) -> 
     return CallAnalysis(**data)
 
 
+def apply_guardrails(analysis: CallAnalysis) -> CallAnalysis:
+    """Deterministic checks on top of the LLM output."""
+    # Only a will_pay call can carry a promise-to-pay.
+    # Catches conditional offers ("I'll pay only after you fix the charge").
+    if analysis.intent != Intent.WILL_PAY:
+        analysis.promised_date = None
+        analysis.promised_amount = None
+        analysis.promises = []
+    # Keep the headline fields consistent with the earliest item in the promise list.
+    elif analysis.promises:
+        analysis.promises.sort(key=lambda p: p.date or "9999-12-31")
+        if analysis.promised_date is None:
+            analysis.promised_date = analysis.promises[0].date
+            analysis.promised_amount = analysis.promises[0].amount
+    return analysis
+
+
 def process_call(
     transcript: str, client: Groq, call_date: Optional[date] = None
 ) -> tuple[CallAnalysis, list[str]]:
-    """Run LLM analysis plus rule-based check; either one can raise the compliance flag."""
-    analysis = analyze(transcript, client, call_date)
+    """Run LLM analysis plus rule-based checks; either one can raise the compliance flag."""
+    analysis = apply_guardrails(analyze(transcript, client, call_date))
     flags = keyword_flags(transcript)
     if flags and not analysis.compliance_flag:
         analysis.compliance_flag = True
